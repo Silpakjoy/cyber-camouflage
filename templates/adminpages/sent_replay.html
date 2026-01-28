@@ -1,0 +1,35 @@
+{#{% extends 'index.html' %}#}
+{#{% block body %}#}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#  <meta charset="UTF-8">#}
+{#  <title>Send replay</title>#}
+{% extends 'userpages/uindex.html' %}
+{% block body %}
+{#  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">#}
+{#</head>#}
+{#<body>#}
+  <div class="container mt-5">
+    <h4 class="mb-4">Send replay</h4>
+    <form action="/myapp/send_replay_post/" method="post">
+        {% csrf_token %}
+
+        <input type="hidden" value="{{ data.id }}" name="id">
+      <!-- Complaint Text -->
+      <div class="mb-3">
+        <label for="complaint" class="form-label">Replay</label>
+        <textarea class="form-control" id="complaint" name="reply" rows="4" placeholder="Write your replay to the massage..." required></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn btn-primary">Send replay</button>
+    </form>
+  </div>
+{% endblock %}
+
+{#  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>#}
+{#</body>#}
+{#</html>#}
+
+{#{% endblock %}#}

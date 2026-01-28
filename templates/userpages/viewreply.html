@@ -1,0 +1,302 @@
+{#{% extends 'userpages/uindex.html' %}#}
+{#{% block body %}#}
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#  <meta charset="UTF-8">#}
+{#  <title>View Complaints</title>#}
+{#  <!-- Bootstrap 5 CSS -->#}
+{#  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">#}
+{#  <!-- DataTables CSS -->#}
+{#  <link href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" rel="stylesheet">#}
+{#</head>#}
+{#<body>#}
+{#  <div class="container mt-5">#}
+{#    <h3 class="mb-4">View reply</h3>#}
+{##}
+{#    <!-- Date Filter Inputs -->#}
+{#    <div class="row mb-3">#}
+{#      <div class="col-md-4">#}
+{#        <label for="fromDate" class="form-label">From Date</label>#}
+{#        <input type="date" id="fromDate" class="form-control">#}
+{#      </div>#}
+{#      <div class="col-md-4">#}
+{#        <label for="toDate" class="form-label">To Date</label>#}
+{#        <input type="date" id="toDate" class="form-control">#}
+{#      </div>#}
+{#    </div>#}
+{##}
+{#    <!-- Complaints Table -->#}
+{#    <div class="table-responsive">#}
+{#      <table class="table table-bordered table-hover" id="complaintTable">#}
+{#        <thead class="table-light">#}
+{#          <tr>#}
+{#            <th>Sl. No.</th>#}
+{#            <th>Date</th>#}
+{#            <th>From</th>#}
+{#            <th>Complaint</th>#}
+{#            <th>Status</th>#}
+{#            <th>Replay</th>#}
+{#          </tr>#}
+{#        </thead>#}
+{#        <tbody>#}
+{#       {% for i in data %}#}
+{#          <tr>#}
+{#            <td>{{ forloop.counter }}</td>#}
+{#            <td>{{ i.date }}</td>#}
+{#            <td>{{ i.USERS.name }}</td>#}
+{#            <td>{{ i.complaint }}</td>#}
+{#            <td>{{ i.status }}</td>#}
+{#            <td>{{ i.replay }}</td>#}
+{##}
+{##}
+{#          </tr>#}
+{#        {% endfor %}  <!-- Add more rows as needed -->#}
+{#        </tbody>#}
+{#      </table>#}
+{#    </div>#}
+{#  </div>#}
+{##}
+{#  <!-- Scripts -->#}
+{#  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>#}
+{#  <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>#}
+{#  <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>#}
+{##}
+{##}
+{#    {% block scripts %}#}
+{#  <script>#}
+{#    // Extend DataTables with custom date filtering#}
+{#    $.fn.dataTable.ext.search.push(function (settings, data, dataIndex) {#}
+{#      const min = document.getElementById('fromDate').value;#}
+{#      const max = document.getElementById('toDate').value;#}
+{#      const dateStr = data[1]; // Date is column index 1#}
+{#      const date = new Date(dateStr);#}
+{##}
+{#      const minDate = min ? new Date(min) : null;#}
+{#      const maxDate = max ? new Date(max) : null;#}
+{##}
+{#      if ((!minDate || date >= minDate) && (!maxDate || date <= maxDate)) {#}
+{#        return true;#}
+{#      }#}
+{#      return false;#}
+{#    });#}
+{##}
+{#    // Initialize DataTable and bind filter events#}
+{#    $(document).ready(function () {#}
+{#      const table = $('#complaintTable').DataTable({#}
+{#        pageLength: 5#}
+{#      });#}
+{##}
+{#      $('#fromDate, #toDate').on('change', function () {#}
+{#        table.draw();#}
+{#      });#}
+{#    });#}
+{#  </script>#}
+{#</body>#}
+{#</html>#}
+{#            {% endblock %}#}
+{##}
+{#{% endblock %}#}
+
+
+{% extends 'userpages/uindex.html' %}
+
+{% block body %}
+<style>
+    /* --- TERMINAL DASHBOARD STYLE --- */
+    .log-terminal {
+        background: #1e293b; /* Card Dark */
+        border: 1px solid rgba(6, 182, 212, 0.2);
+        border-radius: 12px;
+        padding: 30px;
+        margin-top: 40px;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+    }
+
+    .terminal-title {
+        color: #fff;
+        font-weight: 800;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        border-left: 4px solid #06b6d4;
+        padding-left: 15px;
+        margin-bottom: 30px;
+    }
+
+    /* --- QUERY FILTERS --- */
+    .filter-label {
+        font-family: 'Courier New', monospace;
+        font-size: 0.7rem;
+        color: #8b5cf6; /* Neon Violet */
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    .cyber-date-input {
+        background: #0f172a !important;
+        border: 1px solid #334155 !important;
+        color: #06b6d4 !important;
+        border-radius: 4px;
+        font-size: 0.85rem;
+    }
+
+    /* --- LOG TABLE UI --- */
+    .log-table {
+        color: #e2e8f0 !important;
+        margin-top: 20px;
+        border-collapse: separate;
+        border-spacing: 0 5px;
+    }
+
+    .log-table thead th {
+        background: rgba(15, 23, 42, 0.8) !important;
+        color: #94a3b8 !important;
+        font-family: 'Courier New', monospace;
+        font-size: 0.7rem;
+        text-transform: uppercase;
+        border: none !important;
+        padding: 15px !important;
+    }
+
+    .log-table tbody tr {
+        background: rgba(255, 255, 255, 0.02);
+        transition: 0.3s ease;
+    }
+
+    .log-table tbody tr:hover {
+        background: rgba(6, 182, 212, 0.05);
+    }
+
+    .log-table td {
+        border: none !important;
+        vertical-align: middle;
+        padding: 15px !important;
+        font-size: 0.85rem;
+    }
+
+    /* Status Glows */
+    .status-badge {
+        font-size: 0.7rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        padding: 4px 10px;
+        border-radius: 4px;
+        border: 1px solid;
+    }
+    .status-pending { color: #f59e0b; border-color: #f59e0b; background: rgba(245, 158, 11, 0.1); }
+    .status-replied { color: #10b981; border-color: #10b981; background: rgba(16, 185, 129, 0.1); }
+
+    .reply-text {
+        color: #06b6d4;
+        font-style: italic;
+        font-family: 'Courier New', monospace;
+    }
+
+    /* Pagination Styling */
+    .dataTables_wrapper .dataTables_paginate .paginate_button {
+        color: #94a3b8 !important;
+        background: transparent !important;
+        border: 1px solid #334155 !important;
+        margin: 0 3px;
+    }
+    .dataTables_wrapper .dataTables_paginate .paginate_button.current {
+        border-color: #06b6d4 !important;
+        color: #06b6d4 !important;
+    }
+</style>
+
+<div class="container-fluid px-5 py-4">
+    <div class="log-terminal wow fadeIn">
+        <h3 class="terminal-title">Incident_Response_Logs</h3>
+
+        <div class="row g-3 mb-4 p-3 rounded" style="background: rgba(15, 23, 42, 0.4);">
+            <div class="col-md-3">
+                <label for="fromDate" class="filter-label"><i class="bi bi-calendar-event me-2"></i>Range_Start</label>
+                <input type="date" id="fromDate" class="form-control cyber-date-input">
+            </div>
+            <div class="col-md-3">
+                <label for="toDate" class="filter-label"><i class="bi bi-calendar-check me-2"></i>Range_End</label>
+                <input type="date" id="toDate" class="form-control cyber-date-input">
+            </div>
+            <div class="col-md-6 d-flex align-items-end justify-content-end">
+                <span class="text-muted small font-monospace">LOG_ACCESS_LEVEL: AUTHORIZED_USER</span>
+            </div>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table log-table" id="complaintTable">
+                <thead>
+                    <tr>
+                        <th>SEQ_ID</th>
+                        <th>Timestamp</th>
+                        <th>Node_Origin</th>
+                        <th>Incident_Report</th>
+                        <th>Status</th>
+                        <th>Response_Data</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for i in data %}
+                    <tr>
+                        <td class="text-muted font-monospace">#{{ forloop.counter }}</td>
+                        <td class="small">{{ i.date }}</td>
+                        <td class="text-white fw-bold">{{ i.USERS.name }}</td>
+                        <td class="text-wrap" style="max-width: 300px;">{{ i.complaint }}</td>
+                        <td>
+                            {% if i.status|lower == 'pending' %}
+                                <span class="status-badge status-pending">In_Progress</span>
+                            {% else %}
+                                <span class="status-badge status-replied">Resolved</span>
+                            {% endif %}
+                        </td>
+                        <td class="reply-text">
+                            {% if i.replay %}
+                                <i class="bi bi-reply-all me-1"></i>{{ i.replay }}
+                            {% else %}
+                                <span class="text-muted opacity-50">awaiting_input...</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+{% block scripts %}
+<script>
+    // Custom DataTables Filter for Dark Theme
+    $.fn.dataTable.ext.search.push(function (settings, data, dataIndex) {
+      const min = $('#fromDate').val();
+      const max = $('#toDate').val();
+      const dateStr = data[1];
+      const date = new Date(dateStr);
+
+      const minDate = min ? new Date(min) : null;
+      const maxDate = max ? new Date(max) : null;
+
+      if ((!minDate || date >= minDate) && (!maxDate || date <= maxDate)) {
+        return true;
+      }
+      return false;
+    });
+
+    $(document).ready(function () {
+      const table = $('#complaintTable').DataTable({
+        pageLength: 5,
+        "dom": '<"top"f>rt<"bottom"lp><"clear">',
+        "language": {
+            "search": "_INPUT_",
+            "searchPlaceholder": "Filter Log Files..."
+        }
+      });
+
+      $('#fromDate, #toDate').on('change', function () {
+        table.draw();
+      });
+    });
+</script>
+{% endblock %}
+
+{% endblock %}

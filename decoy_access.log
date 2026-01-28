@@ -1,0 +1,670 @@
+Not Found: /
+Forbidden: /myapp/decoy_admin/
+Not Found: /
+Forbidden: /myapp/decoy_admin/
+Forbidden: /myapp/decoy_admin/
+Forbidden: /myapp/decoy_admin/
+Not Found: /
+Forbidden: /myapp/decoy_admin/
+Forbidden: /myapp/decoy_admin/
+Forbidden: /myapp/decoy_admin/
+Forbidden: /myapp/decoy_admin/
+Forbidden: /myapp/decoy_admin/
+Forbidden: /myapp/decoy_admin/
+Not Found: /
+Not Found: /myapp/admin_file_upload_get/img/favicon.ico
+Internal Server Error: /myapp/edit_user_post/
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\utils\datastructures.py", line 84, in __getitem__
+    list_ = super().__getitem__(key)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'pincode'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 222, in edit_user_post
+    pin = request.POST['pincode']
+          ~~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\utils\datastructures.py", line 86, in __getitem__
+    raise MultiValueDictKeyError(key)
+django.utils.datastructures.MultiValueDictKeyError: 'pincode'
+Not Found: /myapp/view_reply_get/img/favicon.ico
+Not Found: /myapp/file_upload_get/img/favicon.ico
+Not Found: /myapp/user_view_uploaded_file_get/img/favicon.ico
+Not Found: /myapp/user_view_forward_file_get/img/favicon.ico
+Not Found: /myapp/forward_file_get/img/favicon.ico
+Internal Server Error: /myapp/chat_send/halo
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1544, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1453, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Internal Server Error: /myapp/chat_send/halo
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1544, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1453, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Internal Server Error: /myapp/chat_send/halo
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1544, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1453, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Internal Server Error: /myapp/chat_send/halo
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1544, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1453, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Forbidden: /myapp/chat_send/halo
+Forbidden: /myapp/chat_send/halo
+Forbidden: /myapp/chat_send/halo
+Forbidden: /myapp/chat_send/halo
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_send/haloj
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat1/18
+Forbidden: /myapp/chat1/18
+Not Found: /
+Internal Server Error: /myapp/chat_send/hi
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1544, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1453, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Internal Server Error: /myapp/chat_send/hi
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1544, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1453, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Internal Server Error: /myapp/chat_send/hi
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1544, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1453, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Internal Server Error: /myapp/chat_send/hi
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1544, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1453, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/file_upload_get/
+Forbidden: /myapp/file_upload_get/
+Forbidden: /myapp/view_other_user_get/
+Forbidden: /myapp/chat1/18
+Not Found: /
+Internal Server Error: /myapp/chat_send/hi
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1559, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1459, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Internal Server Error: /myapp/chat_send/hi
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1559, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1459, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Internal Server Error: /myapp/chat_send/hi
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1559, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1459, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Internal Server Error: /myapp/chat_send/hi
+Traceback (most recent call last):
+  File "C:\Python312\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python312\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1559, in chat_send
+    encrypted_msg = encrypt_message(msg)
+                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\PycharmProjects\cyber_camouflage\myapp\views.py", line 1459, in encrypt_message
+    aesgcm = AESGCM(AES_KEY)
+             ^^^^^^^^^^^^^^^
+ValueError: AESGCM key must be 128, 192, or 256 bits.
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hi
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_send/hijiy
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/
+Forbidden: /myapp/chat_view/

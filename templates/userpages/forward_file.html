@@ -1,0 +1,258 @@
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#    <meta charset="UTF-8">#}
+{#    <meta name="viewport" content="width=device-width, initial-scale=1.0">#}
+{#    <title>Login Page</title>#}
+{#    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">#}
+{##}
+{#</head>#}
+{#<body>#}
+{##}
+{#{% extends 'userpages/uindex.html' %}#}
+{#{% block body %}#}
+{#    <div class="container">#}
+{#        <div class="row justify-content-center">#}
+{#            <div class="col-md-6">#}
+{#                <h2 class="text-center">File upload</h2>#}
+{#                <form action="/myapp/forward_file_post/" method="post" enctype="multipart/form-data">#}
+{#                    {% csrf_token %}#}
+{#                    <div class="form-group">#}
+{#                        <label for="username">Title</label>#}
+{#                        <input type="text" class="form-control" name="title" id="username" required>#}
+{#                    </div>#}
+{#                    <div class="form-group">#}
+{#                        <label for="username">File</label>#}
+{#                        <input type="file" class="form-control" name="file" id="username" required>#}
+{#                    </div>#}
+{#                    <br>#}
+{##}
+{#                    <button type="submit" class="btn btn-primary btn-block">upload</button>#}
+{#                </form>#}
+{#                {% for i in messages %}#}
+{##}
+{#                    <span style="color: #0a0a0a">{{ i }}</span>#}
+{##}
+{#                {% endfor %}#}
+{##}
+{#            </div>#}
+{#        </div>#}
+{#    </div>#}
+{#    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>#}
+{#    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>#}
+{#    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+
+
+
+{% extends 'userpages/uindex.html' %}
+
+{% block body %}
+<style>
+    /* --- CRT SCANLINE & HUD OVERLAY --- */
+    .forward-terminal::before {
+        content: " ";
+        display: block;
+        position: absolute;
+        top: 0; left: 0; bottom: 0; right: 0;
+        background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+                    linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+        z-index: 2;
+        background-size: 100% 4px, 3px 100%;
+        pointer-events: none;
+        opacity: 0.12;
+    }
+
+    /* --- TERMINAL CONTAINER --- */
+    .forward-terminal {
+        max-width: 600px;
+        margin: 60px auto;
+        background: #0a0f18; /* Deep Midnight */
+        border: 2px solid #10b981; /* Emerald Green */
+        border-radius: 4px; /* Industrial Square Corners */
+        padding: 45px;
+        box-shadow: 0 0 30px rgba(16, 185, 129, 0.1), inset 0 0 20px rgba(0,0,0,1);
+        position: relative;
+        overflow: hidden;
+    }
+
+    /* Top HUD Label */
+    .terminal-hud-id {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        background: rgba(16, 185, 129, 0.1);
+        color: #10b981;
+        font-family: 'Courier New', monospace;
+        font-size: 10px;
+        padding: 6px 20px;
+        letter-spacing: 2px;
+        border-bottom: 1px solid rgba(16, 185, 129, 0.3);
+        text-transform: uppercase;
+    }
+
+    .terminal-title {
+        color: #fff;
+        font-family: 'Courier New', monospace;
+        font-weight: 900;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        text-align: center;
+        margin: 25px 0 35px;
+        text-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
+    }
+
+    /* --- INPUT STYLING --- */
+    .cyber-group {
+        margin-bottom: 25px;
+        position: relative;
+        z-index: 3;
+    }
+
+    .cyber-label {
+        color: #10b981; /* Emerald */
+        font-family: 'Courier New', monospace;
+        font-size: 0.7rem;
+        font-weight: bold;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        margin-bottom: 10px;
+        display: block;
+    }
+
+    .cyber-input-text {
+        background: #020617 !important; /* Absolute Dark */
+        border: 1px solid #10b981 !important;
+        color: #06b6d4 !important; /* Cyan for contrast */
+        border-radius: 0;
+        padding: 14px;
+        font-family: monospace;
+        transition: 0.3s;
+    }
+
+    .cyber-input-text:focus {
+        box-shadow: 0 0 15px rgba(16, 185, 129, 0.3);
+        outline: none;
+        background: #0f172a !important;
+    }
+
+    /* File Attachment Zone */
+    .packet-attachment {
+        border: 1px dashed #10b981;
+        background: rgba(16, 185, 129, 0.03);
+        padding: 25px;
+        text-align: center;
+        transition: 0.3s;
+    }
+
+    .packet-attachment:hover {
+        background: rgba(16, 185, 129, 0.08);
+        border-style: solid;
+    }
+
+    .cyber-file-input {
+        color: #94a3b8;
+        font-family: monospace;
+        font-size: 0.8rem;
+    }
+
+    /* --- EXECUTE BUTTON --- */
+    .btn-transmit {
+        width: 100%;
+        background: #10b981;
+        color: #020617;
+        border: none;
+        padding: 15px;
+        font-weight: 900;
+        text-transform: uppercase;
+        letter-spacing: 5px;
+        font-family: 'Courier New', monospace;
+        border-radius: 0;
+        margin-top: 20px;
+        transition: 0.4s;
+        z-index: 3;
+        position: relative;
+    }
+
+    .btn-transmit:hover {
+        background: #fff;
+        color: #000;
+        box-shadow: 0 0 30px #fff;
+        transform: translateY(-2px);
+    }
+
+    /* --- TERMINAL FEEDBACK --- */
+    .system-feedback {
+        margin-top: 25px;
+        padding: 15px;
+        background: #020617;
+        border-left: 4px solid #06b6d4;
+        font-family: 'Courier New', monospace;
+        font-size: 0.8rem;
+        color: #10b981;
+    }
+
+    /* --- DECORATIVE FOOTER --- */
+    .terminal-footer {
+        margin-top: 30px;
+        padding-top: 15px;
+        border-top: 1px solid rgba(16, 185, 129, 0.2);
+        display: flex;
+        justify-content: space-between;
+        color: #475569;
+        font-size: 9px;
+        font-family: monospace;
+    }
+</style>
+
+<div class="container py-5">
+    <div class="forward-terminal wow fadeIn">
+        <div class="terminal-hud-id">FORWARD_PROTOCOL_v4.1 // SECURE_SIGNAL_PATH</div>
+
+        <h2 class="terminal-title">Packet_Injection_Node</h2>
+
+        <form action="/myapp/forward_file_post/" method="post" enctype="multipart/form-data">
+            {% csrf_token %}
+
+            <div class="cyber-group">
+                <label class="cyber-label">
+                    <i class="bi bi-terminal-fill me-2"></i>Header_Label
+                </label>
+                <input type="text" class="form-control cyber-input-text" name="title" placeholder="SET_HEADER_STRING..." required>
+            </div>
+
+            <div class="cyber-group">
+                <label class="cyber-label">
+                    <i class="bi bi-cpu-fill me-2"></i>Data_Payload_Object
+                </label>
+                <div class="packet-attachment">
+                    <input type="file" class="form-control-file cyber-file-input" name="file" required>
+                    <div class="mt-3 text-muted" style="font-size: 10px; font-family: monospace;">STATUS: READY_FOR_UPLINK</div>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-transmit">
+                <i class="bi bi-arrow-up-right-circle-fill me-2"></i> EXECUTE_INJECTION
+            </button>
+        </form>
+
+        {% if messages %}
+        <div class="system-feedback">
+            {% for i in messages %}
+                <div><span class="text-info">[SYS]:</span> {{ i }}</div>
+            {% endfor %}
+        </div>
+        {% endif %}
+
+        <div class="terminal-footer">
+            <span>BIT_RATE: OPTIMAL</span>
+            <span>UPLINK_ENCRYPTION: ACTIVE</span>
+            <span>DEST_NODE: SECURE</span>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

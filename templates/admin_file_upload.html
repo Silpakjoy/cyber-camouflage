@@ -1,0 +1,168 @@
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#    <meta charset="UTF-8">#}
+{#    <meta name="viewport" content="width=device-width, initial-scale=1.0">#}
+{#    <title>Login Page</title>#}
+{#    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">#}
+{##}
+{#</head>#}
+{#<body>#}
+{##}
+{#{% extends 'adminpages/aindex.html' %}#}
+{#{% block body %}#}
+{#    <div class="container">#}
+{#        <div class="row justify-content-center">#}
+{#            <div class="col-md-6">#}
+{#                <h2 class="text-center">File upload</h2>#}
+{#                <form action="/myapp/admin_file_upload_post/#abc" method="post" enctype="multipart/form-data">#}
+{#                    {% csrf_token %}#}
+{#                    <div class="form-group">#}
+{#                        <label for="username">File</label>#}
+{#                        <input type="file" class="form-control" name="file" id="username" required>#}
+{#                    </div>#}
+{#                    <br>#}
+{##}
+{#                    <button type="submit" class="btn btn-primary btn-block">upload</button>#}
+{#                </form>#}
+{#                {% for i in messages %}#}
+{##}
+{#                    <span style="color: #0a0a0a">{{ i }}</span>#}
+{##}
+{#                {% endfor %}#}
+{##}
+{#            </div>#}
+{#        </div>#}
+{#    </div>#}
+{#    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>#}
+{#    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>#}
+{#    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>#}
+{#</body>#}
+{#</html>#}
+{#{% endblock %}#}
+
+
+{% extends 'adminpages/aindex.html' %}
+
+{% block body %}
+<style>
+    /* --- CENTERED ENCRYPTION TERMINAL CARD --- */
+    .upload-card {
+        background: var(--glass-bg) !important;
+        backdrop-filter: blur(15px);
+        -webkit-backdrop-filter: blur(15px);
+        border: 1px solid var(--glass-border);
+        box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+        padding: 40px;
+        border-radius: 20px;
+        margin-top: 50px;
+    }
+
+    /* --- CYBER FORM ELEMENTS --- */
+    .form-label {
+        color: var(--accent-glow);
+        text-transform: uppercase;
+        font-size: 0.75rem;
+        letter-spacing: 2px;
+        font-weight: 600;
+        margin-bottom: 10px;
+    }
+
+    /* Styling the File Input */
+    .cyber-file-input {
+        background: rgba(255, 255, 255, 0.05) !important;
+        border: 1px solid var(--glass-border) !important;
+        color: var(--text-muted) !important;
+        padding: 12px;
+        font-size: 0.85rem;
+        transition: 0.3s ease;
+    }
+
+    .cyber-file-input:focus {
+        border-color: var(--accent-primary) !important;
+        box-shadow: 0 0 15px rgba(139, 92, 246, 0.2);
+        color: var(--text-main) !important;
+    }
+
+    /* --- CUSTOM BUTTON --- */
+    .btn-cyber-upload {
+        background: linear-gradient(45deg, var(--accent-primary), var(--accent-glow));
+        border: none;
+        color: white;
+        text-transform: uppercase;
+        font-weight: 700;
+        letter-spacing: 2px;
+        padding: 12px;
+        transition: 0.4s;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .btn-cyber-upload:hover {
+        box-shadow: 0 0 20px rgba(6, 182, 212, 0.6);
+        transform: translateY(-2px);
+        color: white;
+    }
+
+    /* --- MESSAGE DISPLAY --- */
+    .terminal-msg {
+        font-family: 'Courier New', monospace;
+        font-size: 0.8rem;
+        background: rgba(0, 0, 0, 0.3);
+        padding: 10px;
+        border-left: 3px solid var(--accent-glow);
+        margin-top: 20px;
+        display: block;
+        color: #00ffcc !important; /* Cyber Green/Cyan */
+    }
+</style>
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+
+            <div class="text-center mb-4 wow fadeInDown">
+                <h6 class="text-primary text-uppercase mb-2" style="letter-spacing: 4px;">Data Ingestion</h6>
+                <h2 class="text-white fw-bold">File Encapsulation</h2>
+                <div class="mx-auto" style="width: 50px; height: 2px; background: var(--accent-primary);"></div>
+            </div>
+
+            <div class="upload-card wow fadeInUp" data-wow-delay="0.2s">
+                <form action="/myapp/admin_file_upload_post/#abc" method="post" enctype="multipart/form-data">
+                    {% csrf_token %}
+
+                    <div class="form-group mb-4">
+                        <label for="file-upload" class="form-label">
+                            <i class="bi bi-file-earmark-arrow-up me-2"></i>Select Target File
+                        </label>
+                        <input type="file" class="form-control cyber-file-input" name="file" id="file-upload" required>
+                        <small class="text-muted mt-2 d-block" style="font-size: 0.7rem;">
+                            Authorized formats only. Max payload: 50MB.
+                        </small>
+                    </div>
+
+                    <button type="submit" class="btn btn-cyber-upload w-100 rounded-0">
+                        <i class="bi bi-shield-lock-fill me-2"></i> Initiate Upload
+                    </button>
+                </form>
+
+                {% if messages %}
+                    <div class="mt-4">
+                        {% for i in messages %}
+                            <span class="terminal-msg">
+                                <i class="bi bi-terminal me-2"></i>SYSTEM: {{ i }}
+                            </span>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+            </div>
+
+            <p class="text-center text-muted mt-4 small wow fadeIn" data-wow-delay="0.5s">
+                <i class="bi bi-info-circle me-1"></i> Files are encrypted using AES-256 upon arrival.
+            </p>
+
+        </div>
+    </div>
+</div>
+
+{% endblock %}
